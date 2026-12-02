@@ -40,7 +40,11 @@ return {
                 mappings = {
                     n = {
                         ["dd"] = delete_file,
+                        ["d"] = actions.delete_buffer,
                     },
+                    i = {
+                        ["<C-d>"] = actions.delete_buffer,
+                    }
                 },
                 path_display = { "smart" },
             },
